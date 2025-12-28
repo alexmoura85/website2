@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TV Nazaré Esporte & Rádio Nazaré Gospel</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#000;
+  color:#fff;
+  padding-bottom:90px;
+}
+
+/* HEADER */
+header{
+  background:#111;
+  text-align:center;
+  padding:15px;
+  border-bottom:3px solid #c62828;
+}
+header img{
+  max-height:80px;
+}
+header h1{
+  color:#ff3b3b;
+  margin:10px 0 5px;
+}
+
+/* AO VIVO */
+.ao-vivo{
+  display:inline-block;
+  background:#c62828;
+  padding:6px 14px;
+  border-radius:20px;
+  font-weight:bold;
+  animation: piscar 1s infinite;
+}
+@keyframes piscar{
+  0%{opacity:1;}
+  50%{opacity:0.4;}
+  100%{opacity:1;}
+}
+
+/* PLAYER TV */
+section{
+  padding:20px;
+  max-width:1000px;
+  margin:auto;
+}
+.player{
+  border:3px solid #c62828;
+  border-radius:8px;
+  overflow:hidden;
+}
+video{
+  width:100%;
+  height:450px;
+  background:#000;
+}
+
+/* RÁDIO FIXA */
+.radio-fixa{
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  background:#111;
+  border-top:3px solid #c62828;
+  padding:10px;
+  text-align:center;
+}
+.radio-fixa h3{
+  margin:5px 0;
+  color:#ff3b3b;
+  font-size:16px;
+}
+audio{
+  width:95%;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  font-size:13px;
+  color:#aaa;
+  margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="LOGO-NE-RED.png" alt="TV Nazaré Esporte">
+  <h1>TV Nazaré Esporte</h1>
+  <span class="ao-vivo">🔴 AO VIVO</span>
+</header>
+
+<section>
+  <div class="player">
+    <video controls autoplay playsinline>
+      <source src="https://stmv2.srvif.com/sportvgospel/sportvgospel/playlist.m3u8"
+              type="application/x-mpegURL">
+      Seu navegador não suporta vídeo ao vivo.
+    </video>
+  </div>
+</section>
+
+<footer>
+  © 2025 • TV Nazaré Esporte & Rádio Nazaré Gospel
+</footer>
+
+<!-- RÁDIO FIXA -->
+<div class="radio-fixa">
+  <h3>📻 Rádio Nazaré Gospel — Falando do Amor de Deus</h3>
+  <audio controls autoplay>
+    <source src="http://stm4.srvif.com:8798" type="audio/mpeg">
+    Seu navegador não suporta áudio.
+  </audio>
+</div>
+
+</body>
+</html>
